@@ -1,0 +1,3 @@
+conditions, Theorem 5.2 900
+conditions, Theorem 5.5 1397
+instances rebuilt 4594

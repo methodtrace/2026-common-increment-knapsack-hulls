@@ -1,0 +1,5 @@
+instances rebuilt 486
+opening example: construction rebuilt at X = 121, 122, 123, 124: False False True True
+U 121 least admissible 123 pair bound 106
+three pairs 318 against 314 at X = 121; 316 at X = 122; 318 at X = 123;
+Proposition 3.4: X = 3 realized with R = 8, D = 17

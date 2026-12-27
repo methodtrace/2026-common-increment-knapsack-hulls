@@ -1,0 +1,3 @@
+instances 146
+pairs outside B 6
+with the pair test 190

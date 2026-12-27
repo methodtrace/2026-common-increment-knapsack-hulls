@@ -1,0 +1,3 @@
+windows 295240
+cost over kU in the example of Section 6: 0.148148, 4/27 = 0.148148
+changes of value 2000
