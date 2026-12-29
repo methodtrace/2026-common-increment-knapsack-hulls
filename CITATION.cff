@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the paper and this archive."
 title: "How large must a common first increment be to make two knapsack hulls realizable? (computational artifact)"
 version: 1.0.0
+date-released: 2026-12-28
 doi: 10.5281/zenodo.25472018
 authors:
   - family-names: Chaudhary
@@ -21,6 +22,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25472017
     description: "All versions of this artifact"
+  - type: doi
+    value: 10.48550/arXiv.2612.44057
+    description: "arXiv preprint of the associated manuscript"
 preferred-citation:
   type: article
   title: "How large must a common first increment be to make two knapsack hulls realizable?"
@@ -32,3 +36,5 @@ preferred-citation:
       given-names: Kapil
       orcid: "https://orcid.org/0000-0002-5748-6019"
   year: 2026
+  doi: 10.48550/arXiv.2612.44057
+  url: "https://arxiv.org/abs/2612.44057"

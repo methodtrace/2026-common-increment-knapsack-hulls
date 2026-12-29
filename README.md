@@ -6,6 +6,8 @@ Exact programs for the paper "How large must a common first increment be to make
 
 - This version (1.0.0): https://doi.org/10.5281/zenodo.25472018
 - All versions: https://doi.org/10.5281/zenodo.25472017
+- Preprint: https://arxiv.org/abs/2612.44057 (https://doi.org/10.48550/arXiv.2612.44057)
+- Published version: none yet
 - Repository: https://github.com/methodtrace/2026-common-increment-knapsack-hulls, tag v1.0.0
 
 ## Checks
